@@ -40,6 +40,7 @@ root@github:~# cat specialisms.txt
 [+] Active Directory and Windows security
 [+] Cloud security reviews
 [+] RFID and access-control testing
+[+] LoRa / mesh radio and covert exfiltration channels
 [+] Social engineering
 [+] AI and LLM security testing
 [+] Reconnaissance and reporting automation
@@ -48,6 +49,49 @@ root@github:~# cat specialisms.txt
 ---
 
 ## `./featured-projects`
+
+### [`Ghostwire`](https://github.com/Zetascrub/Ghostwire)
+
+A pocket network and radio scout for the M5Stack Cardputer ADV — a field companion for authorised security work, not a laptop replacement.
+
+```text
+Cardputer ADV
+   ├── Wi-Fi / BLE / mesh scouting
+   ├── connected-network recon
+   ├── SD-backed evidence capture
+   └── on-screen "Familiar" that reacts to what the deck finds
+```
+
+Current release: **Ghostwire 0.6.0**. Built to help you notice changes in the field, not to pretend a handheld replaces an assessment suite.
+
+---
+
+### [`Digipet`](https://github.com/Zetascrub/Digipet)
+
+A virtual pet that lives entirely on an ESP32-S3. No app, no account, no cloud — just a touchscreen and a companion built from its own procedurally generated genome.
+
+```text
+ESP32-S3 companion firmware
+   └── genome generated at runtime
+         └── egg → creature → animation
+               └── nothing borrowed, nothing cloud-based
+```
+
+Takes cues from Digivice-era hardware pets, but every creature, egg and animation is generated on-device. Not everything I build needs a CVE attached to it.
+
+---
+
+### [`LoraX`](https://github.com/Zetascrub/LoraX)
+
+LoRa Xtract — a demonstration tool for airgap data exfiltration over Meshtastic LoRa mesh radio.
+
+```text
+[Victim machine] --(Meshtastic)--> [Solar relay] --(LoRa RF)--> [Attacker node]
+```
+
+No internet, Wi-Fi or Bluetooth involved. Built for security talks and authorised engagements — not for use against systems you don't own or have explicit written permission to test.
+
+---
 
 ### [`Sift`](https://github.com/Zetascrub/Flockit)
 
@@ -168,6 +212,11 @@ toolkit = {
         "Prowler",
         "Scout Suite",
     ],
+    "firmware": [
+        "ESP-IDF",
+        "PlatformIO",
+        "Meshtastic",
+    ],
 }
 ```
 
@@ -181,7 +230,7 @@ Flipper Zero            Proxmark3 RDV4
 Chameleon Ultra         Bash Bunny
 Shark Jack              Malduino
 RTL-SDR                 ESP32
-M5Stack                 Raspberry Pi
+M5Stack Cardputer ADV   Raspberry Pi
 LoRa / Meshtastic       Custom assessment devices
 ```
 
