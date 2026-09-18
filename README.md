@@ -34,7 +34,25 @@ Zetascrub
 
 ## `./featured-projects`
 
-### [`Ghostwire`](https://github.com/Zetascrub/Ghostwire)
+### `Reconclave` — coordinated field kit
+
+One protocol, independent tools, a cooperating field kit. [`Reconclave`](https://github.com/Zetascrub/Reconclave) is the shared protocol, trust model, and design system tying together a desktop coordinator and a growing fleet of purpose-built hardware nodes — each one useful standalone, more capable together.
+
+```text
+Reconclave (protocol + trust model) → Reconclave Command (coordinator) → node fleet
+```
+
+- [`Reconclave Command`](https://github.com/Zetascrub/Reconclave-Command) — desktop coordinator: projects, workflows, local tools, evidence review
+- [`FieldDeck`](https://github.com/Zetascrub/FieldDeck) — Cardputer ADV portable console and mobile coordinator
+- [`Relay`](https://github.com/Zetascrub/Relay) — Unit PoE-P4 wired, always-on execution node
+- [`ZetaDongle`](https://github.com/Zetascrub/ZetaDongle) — LILYGO T-Dongle-S3 pocket USB automation node
+- [`Sightline`](https://github.com/Zetascrub/Sightline) — T-Display K230 vision, positioning and edge-analysis node
+
+---
+
+### `./standalone-hardware`
+
+#### [`Ghostwire`](https://github.com/Zetascrub/Ghostwire)
 
 A pocket network and radio scout for the M5Stack Cardputer ADV — a field companion for authorised security work, not a laptop replacement.
 
@@ -42,9 +60,7 @@ A pocket network and radio scout for the M5Stack Cardputer ADV — a field compa
 Cardputer ADV → Wi-Fi / BLE / mesh scouting → SD-backed evidence → on-screen "Familiar"
 ```
 
----
-
-### [`Digipet`](https://github.com/Zetascrub/Digipet)
+#### [`Digipet`](https://github.com/Zetascrub/Digipet)
 
 A virtual pet that lives entirely on an ESP32-S3. No app, no account, no cloud — just a touchscreen and a companion built from its own procedurally generated genome.
 
@@ -52,9 +68,15 @@ A virtual pet that lives entirely on an ESP32-S3. No app, no account, no cloud �
 ESP32-S3 firmware → genome generated at runtime → egg → creature → animation
 ```
 
----
+#### [`ZetaWatch`](https://github.com/Zetascrub/Zetawatch)
 
-### [`LoraX`](https://github.com/Zetascrub/LoraX)
+Custom firmware and a companion Android app for a touchscreen AMOLED smartwatch — phone notifications over BLE, and a press-and-hold voice assistant that talks to Home Assistant.
+
+```text
+Watch face → BLE notification relay → press-and-hold voice → Home Assistant
+```
+
+#### [`LoraX`](https://github.com/Zetascrub/LoraX)
 
 LoRa Xtract — a demonstration tool for airgap data exfiltration over Meshtastic LoRa mesh radio, built for security talks and authorised engagements.
 
@@ -64,12 +86,20 @@ LoRa Xtract — a demonstration tool for airgap data exfiltration over Meshtasti
 
 ---
 
+### `./compliance-tooling`
+
+- [`Cyber-Essentials-Checker`](https://github.com/Zetascrub/Cyber-Essentials-Checker) — reviews Cyber Essentials assessment answers against compliance rules, with optional AI-assisted answer review
+- [`Cyber-Essentials-Portal-Scrapper`](https://github.com/Zetascrub/Cyber-Essentials-Portal-Scrapper) — browser extension adding an at-a-glance assessment overview and bulk CSV export to the IASME certification portal
+
+---
+
 ## `./current-operations`
 
 ```text
-[*] Building portable security hardware (Ghostwire, LoraX)
+[*] Growing the Reconclave fleet (Command, FieldDeck, Relay, ZetaDongle, Sightline)
+[*] Building portable security hardware (Ghostwire, ZetaWatch, LoraX)
+[*] Automating Cyber Essentials assessment review
 [*] Researching AI and LLM attack surfaces
-[*] Refining reconnaissance and reporting automation
 ```
 
 ---
